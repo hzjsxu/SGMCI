@@ -1,1 +1,1 @@
-/data/xujs/Project/HiC2PoreC/code/H2P/GB_R2/SGMCI/scripts/datasets_HR.py
+SGMCI/scripts/datasets_HR.py
