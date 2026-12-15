@@ -1,1 +1,1 @@
-/data/xujs/Project/HiC2PoreC/code/H2P/dataset/hg38.1Mb.node_num.txt
+dataset/hg38.1Mb.node_num.txt
