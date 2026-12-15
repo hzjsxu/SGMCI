@@ -1,0 +1,7 @@
+chrom	chrom_node_num
+chr2L	921
+chr2R	846
+chr3L	982
+chr3R	1117
+chr4	55
+chrX	897

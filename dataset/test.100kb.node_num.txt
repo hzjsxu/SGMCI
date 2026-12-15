@@ -1,0 +1,5 @@
+chrom	chrom_node_num
+chr19	587
+chr20	645
+chr21	468
+chr22	509

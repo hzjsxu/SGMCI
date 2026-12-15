@@ -1,0 +1,4 @@
+chrom	chrom_node_num
+chr1	2490
+chr2	2422
+chr3	1983
