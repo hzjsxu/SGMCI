@@ -2,7 +2,7 @@
 
 **SGMCI** predicts multi-way chromatin interactions (MCIs) from pairwise Hi-C contact maps by casting MCI inference as subgraph classification on the Hi-C graph.
 
-This repository is the code release corresponding to the SGMCI manuscript Methods.
+<img width="2384" height="2588" alt="image" src="https://github.com/user-attachments/assets/3550bb3c-b9cf-4633-abe8-5e58ed1d741e" />
 
 Multi-way chromatin interactions (MCIs) orchestrate higher-order genome organization, yet their genome-wide inference from Hi-C remains challenging. We present SGMCI, a subgraph representation learning framework that casts MCI prediction as subgraph classification on Hi-C graphs. SGMCI integrates graph autoencoder-derived node embeddings, graph convolutional message passing, concatenated readout, and MLP decoding. Performance is assessed by chromosome-level leave-one-out cross-validation. Across four human and mouse cell lines and three resolutions, SGMCI achieves satisfactory performance. Predictions are validated by DNA seqFISH+. Additionally, cell-type-specific MCIs identified by SGMCI are enriched for cell-identity genes. SGMCI offers a scalable route to decode 3D genome architecture from Hi-C data.
 
@@ -59,7 +59,6 @@ You'll need to install the following packages in order to run the codes.
 - umap-learn 0.5.6
 
 We recommend using conda (the project root provides environment.yml):
-In the project root
 conda env create -f environment.yml
 conda activate SGMCI
 ```
