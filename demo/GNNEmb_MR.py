@@ -1,1 +1,1 @@
-/data/xujs/Project/HiC2PoreC/code/H2P/GB_R2/SGMCI/scripts/GNNEmb_MR.py
+SGMCI/scripts/GNNEmb_MR.py
